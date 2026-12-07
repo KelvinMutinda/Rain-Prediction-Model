@@ -1,3 +1,4 @@
+import utils.session
 import opendatasets as od 
 import matplotlib.pyplot as plt
 import seaborn as sns
